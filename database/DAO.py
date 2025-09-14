@@ -59,7 +59,7 @@ class DAO():
                     and r.`year` = %s
                     and r1.position < r2.position
                     and r1.`position` is not null
-                    and r1.`position` is not null
+                    and r2.`position` is not null
                     group by d1, d2"""
 
         cursor.execute(query, (year,))
